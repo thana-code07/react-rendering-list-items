@@ -21,7 +21,22 @@ function MovieCard(props) {
         <p>Year: {year}</p>
         <p>Runtime: {runtime}</p>
         <p>Director: {director}</p>
-        <p>Genres: {genres}</p>
+        <p>
+          Genres:{" "}
+          {genres.map((genre) => {
+            return (
+              <span
+                style={{
+                  backgroundColor: "#EAAC99",
+                  color: "black",
+                  marginRight: "10px",
+                }}
+              >
+                {genre}
+              </span>
+            );
+          })}
+        </p>
         <p>IMDB rating: {imdbRating}</p>
         <p>IMDB votes: {imdbVotes}</p>
       </div>
